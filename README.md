@@ -1,7 +1,7 @@
 # SUSFS-Next
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/bmax121/KernelPatch/main/doc/logo.png" width="90" alt="KernelPatch Logo"/>
+  <img src="https://avatars.githubusercontent.com/u/154562080?s=200&v=4" width="95" alt="APatch Logo"/>
 </p>
 
 <p align="center">
