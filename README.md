@@ -1,7 +1,7 @@
 # SUSFS-Next
 
 <p align="center">
-  <img src="https://i.imgur.com/bTbjJ7M.png"/>
+  <img src="https://i.imgur.com/bTbjJ7M.png" width="160"/>
 </p>
 
 <p align="center">
