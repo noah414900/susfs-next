@@ -1,7 +1,7 @@
 # SUSFS-Next
 
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/154562080?s=200&v=4" width="95" alt="APatch Logo"/>
+  <img src="https://i.imgur.com/bTbjJ7M.png"/>
 </p>
 
 <p align="center">
